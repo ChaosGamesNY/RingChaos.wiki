@@ -1,3 +1,4 @@
+# Ring Chaos
 **by ChaosGames**
 **Ring Chaos** is a pack of mystical rings with various uses. The goal of these rings is to create new useful items that can not only make keeping your favorite tools around longer, but can add tools that have more specific and sometimes very powerful uses. More rings may be added in future updates.
 ## Completed Rings as of release 1.0.0
