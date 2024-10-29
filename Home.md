@@ -3,7 +3,7 @@
 ## Completed Rings as of release 1.0.0
 1. [Ring of Reconstruction](https://github.com/ChaosGamesNY/RingChaos/wiki/Ring-of-Reconstruction)
 2. [Ring of Restoration](https://github.com/ChaosGamesNY/RingChaos/wiki/Ring-of-Restoration)
-3. Ring of Damage
+3. [Ring of Damage](https://github.com/ChaosGamesNY/RingChaos/wiki/Second-Hand-Ring)
 ## Rings in planning
 1. Minor Ring of Breakage
 2. Epic Ring of Breakage
